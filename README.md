@@ -11,7 +11,7 @@ By transforming raw transaction data into actionable insights, the system demons
 
 ---
 
-## Project Architecture & Data Flow
+##Project Architecture & Data Flow
 
 The Finepay Analytics platform follows a complete end-to-end fintech analytics pipeline, starting from transaction generation and ending with real-time failure prediction and business intelligence reporting.
 
@@ -36,7 +36,7 @@ graph TD
     G --> N[Business Insight Charts]
 ```
 
-### System Workflow
+###System Workflow
 
 #### Phase 1: Data Engineering Layer
 
