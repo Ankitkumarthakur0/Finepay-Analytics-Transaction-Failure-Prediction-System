@@ -1,0 +1,235 @@
+{
+    "generated_at": "2026-06-08 02:13:20",
+    "summary": {
+        "total_transactions": 50000,
+        "successful_tx": 44982.0,
+        "failed_tx": 5018.0,
+        "revenue_realized": 565090801.43,
+        "revenue_lost": 83421709.74,
+        "success_rate_pct": 89.96,
+        "loss_rate_pct": 12.86
+    },
+    "bank_performance": [
+        {
+            "bank_name": "IndusInd",
+            "total_tx": 5041,
+            "success_rate": 90.42
+        },
+        {
+            "bank_name": "Axis",
+            "total_tx": 4939,
+            "success_rate": 90.38
+        },
+        {
+            "bank_name": "PNB",
+            "total_tx": 4947,
+            "success_rate": 90.36
+        },
+        {
+            "bank_name": "BOB",
+            "total_tx": 5122,
+            "success_rate": 90.28
+        },
+        {
+            "bank_name": "Federal Bank",
+            "total_tx": 4963,
+            "success_rate": 90.17
+        },
+        {
+            "bank_name": "Kotak",
+            "total_tx": 5050,
+            "success_rate": 90.08
+        },
+        {
+            "bank_name": "HDFC",
+            "total_tx": 4906,
+            "success_rate": 90.05
+        },
+        {
+            "bank_name": "Yes Bank",
+            "total_tx": 5129,
+            "success_rate": 89.47
+        },
+        {
+            "bank_name": "ICICI",
+            "total_tx": 4956,
+            "success_rate": 89.25
+        },
+        {
+            "bank_name": "SBI",
+            "total_tx": 4947,
+            "success_rate": 89.19
+        }
+    ],
+    "payment_mode_performance": [
+        {
+            "payment_mode_name": "Card",
+            "total_tx": 12511,
+            "failure_rate": 10.42
+        },
+        {
+            "payment_mode_name": "Net Banking",
+            "total_tx": 12461,
+            "failure_rate": 10.18
+        },
+        {
+            "payment_mode_name": "Wallet",
+            "total_tx": 12550,
+            "failure_rate": 9.9
+        },
+        {
+            "payment_mode_name": "UPI",
+            "total_tx": 12478,
+            "failure_rate": 9.63
+        }
+    ],
+    "merchant_category_losses": [
+        {
+            "merchant_category": "Electronics",
+            "revenue_lost": 67320254.65,
+            "total_attempted": 480766787.66
+        },
+        {
+            "merchant_category": "Fashion",
+            "revenue_lost": 8930427.05,
+            "total_attempted": 91044066.73
+        },
+        {
+            "merchant_category": "Restaurant",
+            "revenue_lost": 2746030.68,
+            "total_attempted": 30814249.17
+        },
+        {
+            "merchant_category": "Pharmacy",
+            "revenue_lost": 2281411.83,
+            "total_attempted": 25553156.18
+        },
+        {
+            "merchant_category": "Grocery",
+            "revenue_lost": 2143585.53,
+            "total_attempted": 20334251.43
+        }
+    ],
+    "hourly_trend": [
+        {
+            "hour": 0,
+            "total_tx": 2087,
+            "failure_rate": 7.24
+        },
+        {
+            "hour": 1,
+            "total_tx": 2071,
+            "failure_rate": 7.44
+        },
+        {
+            "hour": 2,
+            "total_tx": 2159,
+            "failure_rate": 7.83
+        },
+        {
+            "hour": 3,
+            "total_tx": 2127,
+            "failure_rate": 8.13
+        },
+        {
+            "hour": 4,
+            "total_tx": 2114,
+            "failure_rate": 8.18
+        },
+        {
+            "hour": 5,
+            "total_tx": 2072,
+            "failure_rate": 7.38
+        },
+        {
+            "hour": 6,
+            "total_tx": 2099,
+            "failure_rate": 7.58
+        },
+        {
+            "hour": 7,
+            "total_tx": 2021,
+            "failure_rate": 8.86
+        },
+        {
+            "hour": 8,
+            "total_tx": 2066,
+            "failure_rate": 9.49
+        },
+        {
+            "hour": 9,
+            "total_tx": 2097,
+            "failure_rate": 8.11
+        },
+        {
+            "hour": 10,
+            "total_tx": 2027,
+            "failure_rate": 7.89
+        },
+        {
+            "hour": 11,
+            "total_tx": 2012,
+            "failure_rate": 8.4
+        },
+        {
+            "hour": 12,
+            "total_tx": 2166,
+            "failure_rate": 7.94
+        },
+        {
+            "hour": 13,
+            "total_tx": 2153,
+            "failure_rate": 8.55
+        },
+        {
+            "hour": 14,
+            "total_tx": 2076,
+            "failure_rate": 8.38
+        },
+        {
+            "hour": 15,
+            "total_tx": 2081,
+            "failure_rate": 7.64
+        },
+        {
+            "hour": 16,
+            "total_tx": 2052,
+            "failure_rate": 7.89
+        },
+        {
+            "hour": 17,
+            "total_tx": 2096,
+            "failure_rate": 7.78
+        },
+        {
+            "hour": 18,
+            "total_tx": 2046,
+            "failure_rate": 17.16
+        },
+        {
+            "hour": 19,
+            "total_tx": 2095,
+            "failure_rate": 18.19
+        },
+        {
+            "hour": 20,
+            "total_tx": 2090,
+            "failure_rate": 17.75
+        },
+        {
+            "hour": 21,
+            "total_tx": 2121,
+            "failure_rate": 17.68
+        },
+        {
+            "hour": 22,
+            "total_tx": 2034,
+            "failure_rate": 17.99
+        },
+        {
+            "hour": 23,
+            "total_tx": 2038,
+            "failure_rate": 7.56
+        }
+    ]
+}
