@@ -494,7 +494,7 @@ The trained model successfully learned the simulated transaction failure pattern
 
 ### Performance Interpretation
 
-* The model achieves a **ROC-AUC of 0.8642**, indicating strong separation between successful and failed transactions.
+* The model achieves an **ROC-AUC of 0.8642**, indicating strong separation between successful and failed transactions.
 * The classifier correctly identifies a significant portion of high-risk transactions while maintaining overall system accuracy.
 * The relatively low number of false negatives demonstrates the model's ability to capture operational risk events before they occur.
 
@@ -556,10 +556,10 @@ Update the `.env` file with your MySQL credentials:
 
 ```env
 DB_HOST=localhost
-DB_PORT=3306
+DB_PORT=3307
 DB_USER=root
 DB_PASSWORD=your_password
-DB_NAME=finpay_analytics
+DB_NAME=your Database name 
 ```
 
 ---
@@ -659,7 +659,7 @@ The model returns a transaction failure probability score, enabling proactive id
 
 ---
 
-## 📊 Power BI Dashboard Integration
+## Power BI Dashboard Integration
 
 The Finepay Analytics project includes built-in database views optimized for direct Power BI integration. This setup mirrors production environments where BI dashboards consume pre-aggregated business metrics instead of performing heavy transformations on raw transactional tables.
 
@@ -701,9 +701,3 @@ The Finepay Analytics project includes built-in database views optimized for dir
 * **Operational Risk Highlights**: Display key model decision drivers: Poor Network (45% failure rate), Peak Hour Traffic (+10%), High Value Transaction (+5%), Repeated Customer Failures (+50%).
 
 ---
-
-## 💬 Interview Talking Points
-
-If asked during an interview how transaction analytics and predictions are delivered to business users:
-> *"I built an end-to-end data pipeline where transactions are stored in MySQL, analyzed using advanced SQL queries, and visualised through Power BI dashboards using pre-aggregated database views. This separates analytical loads from transactional ones, reducing DAX complexity and improving performance. In parallel, a Random Forest model uses these exact features to predict failures in real time via our inference engine."*
-
